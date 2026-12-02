@@ -47,7 +47,7 @@
   },
   "homepage": "https://github.com/thibmeu/quicvarint#readme",
   "devDependencies": {
-    "@fast-check/vitest": "^0.5.0",
+    "@fast-check/vitest": "^0.6.0",
     "fast-check": "^4.6.0",
     "oxlint": "^1.73.0",
     "prettier": "^3.8.1",
